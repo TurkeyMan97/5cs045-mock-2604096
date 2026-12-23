@@ -1,0 +1,18 @@
+.body{
+	color: lightgray;
+}
+
+.h1{
+	text-align: center;
+	text-decoration-line: underline;
+	color: red;
+}
+
+.card{
+  color: white;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  display: flex;
+  text-align: center;
+  border-color: red;
+
+}
